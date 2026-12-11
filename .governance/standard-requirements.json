@@ -2,11 +2,16 @@
   "schema": "wellman.standard-requirements/v1",
   "profiles": [
     "baseline",
+    "deployment",
     "runtime-service"
   ],
   "requirements": [
     {
       "id": "wellmanifest/authority-lifecycle",
+      "minimumLevel": "S5"
+    },
+    {
+      "id": "wellmanifest/deployment",
       "minimumLevel": "S5"
     },
     {
@@ -31,7 +36,7 @@
     },
     {
       "id": "wellmanifest/merge",
-      "minimumLevel": "S4"
+      "minimumLevel": "S5"
     },
     {
       "id": "wellmanifest/new-project",
@@ -40,6 +45,10 @@
     {
       "id": "wellmanifest/poa",
       "minimumLevel": "S5"
+    },
+    {
+      "id": "wellmanifest/python",
+      "minimumLevel": "S1"
     },
     {
       "id": "wellmanifest/semver",
