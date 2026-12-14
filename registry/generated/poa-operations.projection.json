@@ -1,0 +1,192 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/android/key/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/android/key/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/android/open_url/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/android/open_url/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/android/screenshot/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/android/screenshot/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/android/swipe/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/android/swipe/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/android/tap/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/android/tap/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/android/text/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/android/text/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://clikvm/android/wait/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/android/wait/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/device/api/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/api/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/device/key/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/key/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/device/open_url/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/open_url/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/device/screenshot/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/screenshot/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/device/swipe/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/swipe/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/device/tap/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/tap/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "unknown",
+        "unknown"
+      ],
+      "id": "proc://clikvm/device/text/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/text/v1"
+    },
+    {
+      "content_sha256": "sha256:13d6e51d842760ac1bb80b8acd3fce36ee795893f276e07bcb624cc306924c30",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://clikvm/device/wait/v1",
+      "source_id": "POA_OPERATIONS",
+      "source_kind": "poa-process",
+      "source_path": ".governance/poa-operations.json",
+      "uri": "proc://clikvm/device/wait/v1"
+    }
+  ],
+  "entry_count": 15,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "POA_OPERATIONS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "registry/poa-operations.registry.policy",
+  "spec_sha256": "sha256:e120cad30da806af65886871cdfc1c9b61cb8203ddba756e8e6c917fe6315ab6",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}
