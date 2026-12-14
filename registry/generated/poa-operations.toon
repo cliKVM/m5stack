@@ -1,0 +1,17 @@
+# wellmanifest.registry/toon@1 projection=POA_OPERATIONS_V1 schema=wellmanifest.poa/registry/v1
+entries[15]{id,uri,source_kind,effects}:
+  proc://clikvm/android/key/v1,proc://clikvm/android/key/v1,poa-process,unknown|unknown
+  proc://clikvm/android/open_url/v1,proc://clikvm/android/open_url/v1,poa-process,unknown|unknown
+  proc://clikvm/android/screenshot/v1,proc://clikvm/android/screenshot/v1,poa-process,unknown|unknown
+  proc://clikvm/android/swipe/v1,proc://clikvm/android/swipe/v1,poa-process,unknown|unknown
+  proc://clikvm/android/tap/v1,proc://clikvm/android/tap/v1,poa-process,unknown|unknown
+  proc://clikvm/android/text/v1,proc://clikvm/android/text/v1,poa-process,unknown|unknown
+  proc://clikvm/android/wait/v1,proc://clikvm/android/wait/v1,poa-process,read
+  proc://clikvm/device/api/v1,proc://clikvm/device/api/v1,poa-process,unknown|unknown
+  proc://clikvm/device/key/v1,proc://clikvm/device/key/v1,poa-process,unknown|unknown
+  proc://clikvm/device/open_url/v1,proc://clikvm/device/open_url/v1,poa-process,unknown|unknown
+  proc://clikvm/device/screenshot/v1,proc://clikvm/device/screenshot/v1,poa-process,unknown|unknown
+  proc://clikvm/device/swipe/v1,proc://clikvm/device/swipe/v1,poa-process,unknown|unknown
+  proc://clikvm/device/tap/v1,proc://clikvm/device/tap/v1,poa-process,unknown|unknown
+  proc://clikvm/device/text/v1,proc://clikvm/device/text/v1,poa-process,unknown|unknown
+  proc://clikvm/device/wait/v1,proc://clikvm/device/wait/v1,poa-process,read
